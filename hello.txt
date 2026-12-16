@@ -1,0 +1,13 @@
+Hello world 
+
+My name is aenim
+This is my first Github project.
+im learning Git, Github, and software development
+My development journey 
+- Installed Visual Studio Code.
+- Installed Git.
+- Connected GitHub.
+- Created my first repository.
+- Successfully pushed my first commit.
+
+Next destination: Learning C++ and Rust.
